@@ -1,7 +1,15 @@
 [
   {
-    "listing": "/index.html",
+    "listing": "/pages.html",
     "items": [
+      "/pages/seg-y.html",
+      "/pages/unsolved-problems.html"
+    ]
+  },
+  {
+    "listing": "/blog.html",
+    "items": [
+      "/blog/force-vibecode-hackathon/index.html",
       "/blog/what-happens-next-to-software.html",
       "/blog/open-source-in-2026/index.html",
       "/blog/lessons-from-a-workshop.html",
@@ -19,15 +27,9 @@
     ]
   },
   {
-    "listing": "/pages.html",
+    "listing": "/index.html",
     "items": [
-      "/pages/seg-y.html",
-      "/pages/unsolved-problems.html"
-    ]
-  },
-  {
-    "listing": "/blog.html",
-    "items": [
+      "/blog/force-vibecode-hackathon/index.html",
       "/blog/what-happens-next-to-software.html",
       "/blog/open-source-in-2026/index.html",
       "/blog/lessons-from-a-workshop.html",

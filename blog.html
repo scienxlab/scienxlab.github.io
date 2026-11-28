@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.9.38">
+<meta name="generator" content="quarto-1.11.9">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -12,10 +12,13 @@
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
 */
-code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -38,14 +41,15 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-listing/quarto-listing.js"></script>
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-81974946a21284b78f30ecdd7f568928.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-7914cb49834bedee88a1ff8a981ab387.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -95,16 +99,10 @@ ul.task-list li input[type="checkbox"] {
       window['quarto-listing-loaded']();
     }
   });
-
-  window.addEventListener('hashchange',() => {
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  })
   </script>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
-  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
 
 <script type="text/javascript">
 const typesetMath = (el) => {
@@ -138,11 +136,11 @@ window.Quarto = {
 <meta property="og:site_name" content="scienxlab">
 </head>
 
-<body class="nav-fixed quarto-light">
+<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
-    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a href="./index.html" class="navbar-brand navbar-brand-logo">
@@ -153,8 +151,7 @@ window.Quarto = {
     <span class="navbar-title">scienxlab</span>
     </a>
   </div>
-            <div id="quarto-search" class="" title="Search"></div>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
@@ -185,6 +182,7 @@ window.Quarto = {
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
 </div>
+            <div id="quarto-search" class="" title="Search"></div>
       </div> <!-- /container-fluid -->
     </nav>
 </header>
@@ -194,9 +192,9 @@ window.Quarto = {
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
         
-    <h5 class="quarto-listing-category-title">Categories</h5><div class="quarto-listing-category category-default"><div class="category" data-category="">All <span class="quarto-category-count">(14)</span></div><div class="category" data-category="YWk=">ai <span class="quarto-category-count">(4)</span></div><div class="category" data-category="Y29tbXVuaWNhdGlvbg==">communication <span class="quarto-category-count">(2)</span></div><div class="category" data-category="Y29tbXVuaXRpZXM=">communities <span class="quarto-category-count">(2)</span></div><div class="category" data-category="ZXZlbnRz">events <span class="quarto-category-count">(6)</span></div><div class="category" data-category="b3BlbiUyMHNvdXJjZQ==">open source <span class="quarto-category-count">(3)</span></div><div class="category" data-category="cHJvZ3JhbW1pbmc=">programming <span class="quarto-category-count">(3)</span></div><div class="category" data-category="c2FmZXR5">safety <span class="quarto-category-count">(1)</span></div><div class="category" data-category="d2luZA==">wind <span class="quarto-category-count">(2)</span></div></div></div>
+    <h5 class="quarto-listing-category-title">Categories</h5><div class="quarto-listing-category category-default"><div class="category" data-category="">All <span class="quarto-category-count">(15)</span></div><div class="category" data-category="YWk=">ai <span class="quarto-category-count">(4)</span></div><div class="category" data-category="Y29tbXVuaWNhdGlvbg==">communication <span class="quarto-category-count">(2)</span></div><div class="category" data-category="Y29tbXVuaXRpZXM=">communities <span class="quarto-category-count">(2)</span></div><div class="category" data-category="ZXZlbnRz">events <span class="quarto-category-count">(6)</span></div><div class="category" data-category="b3BlbiUyMHNvdXJjZQ==">open source <span class="quarto-category-count">(3)</span></div><div class="category" data-category="cHJvZ3JhbW1pbmc=">programming <span class="quarto-category-count">(3)</span></div><div class="category" data-category="c2FmZXR5">safety <span class="quarto-category-count">(1)</span></div><div class="category" data-category="d2luZA==">wind <span class="quarto-category-count">(2)</span></div></div></div>
 <!-- main -->
-<main class="content" id="quarto-document-content">
+<main class="content" id="quarto-document-content" tabindex="-1">
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
@@ -223,15 +221,42 @@ window.Quarto = {
 
 <div class="quarto-listing quarto-listing-container-default" id="listing-listing">
 <div class="list quarto-listing-default">
-<div class="quarto-post image-right" data-index="0" data-categories="YWklMkNwcm9ncmFtbWluZw==" data-listing-date-sort="1781827200000" data-listing-file-modified-sort="1781860787297" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="408">
-<div class="thumbnail"><a href="./blog/what-happens-next-to-software.html" class="no-external">
+<div class="quarto-post image-right" data-index="0" data-listing-date-sort="1795824000000" data-listing-file-modified-sort="1795907587262" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="5" data-listing-word-count-sort="972">
+<div class="thumbnail"><a href="./blog/force-vibecode-hackathon/index.html" class="no-external-icon">
+
+<p class="card-img-top"><img loading='lazy' src="blog/force-vibecode-hackathon/hackers.jpg"  class="thumbnail-image card-img"/></p>
+
+</a></div>
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./blog/force-vibecode-hackathon/index.html" class="no-external-icon">FORCE Hackathon — vibecode edition</a>
+</h3>
+<div class="listing-description">
+<a href="./blog/force-vibecode-hackathon/index.html" class="no-external-icon">
+<p>Vibecoding comes to the FORCE hackathon in Stavanger</p>
+</a>
+</div>
+</div>
+<div class="metadata">
+<a href="./blog/force-vibecode-hackathon/index.html" class="no-external-icon">
+<div class="listing-date">
+Nov 28, 2026
+</div>
+<div class="listing-author">
+Matt Hall
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="1" data-categories="YWklMkNwcm9ncmFtbWluZw==" data-listing-date-sort="1781827200000" data-listing-file-modified-sort="1795907587276" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="408">
+<div class="thumbnail"><a href="./blog/what-happens-next-to-software.html" class="no-external-icon" aria-hidden="true" tabindex="-1">
 
 <div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./blog/what-happens-next-to-software.html" class="no-external">What happens next to software development?</a>
+<a href="./blog/what-happens-next-to-software.html" class="no-external-icon">What happens next to software development?</a>
 </h3>
 <div class="listing-categories">
 
@@ -240,12 +265,14 @@ window.Quarto = {
 <div class="listing-category" onclick="window.quartoListingCategory('cHJvZ3JhbW1pbmc='); return false;">programming</div>
 
 </div>
-<div class="delink listing-description"><a href="./blog/what-happens-next-to-software.html" class="no-external">
+<div class="listing-description">
+<a href="./blog/what-happens-next-to-software.html" class="no-external-icon">
 <p>The economics of re-usable code will shape the future profession of software development</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./blog/what-happens-next-to-software.html" class="no-external">
+<a href="./blog/what-happens-next-to-software.html" class="no-external-icon">
 <div class="listing-date">
 Jun 19, 2026
 </div>
@@ -255,15 +282,15 @@ Matt Hall
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="1" data-categories="b3BlbiUyMHNvdXJjZSUyQ2NvbW11bml0aWVzJTJDYWklMkNwcm9ncmFtbWluZw==" data-listing-date-sort="1781481600000" data-listing-file-modified-sort="1781860787293" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="5" data-listing-word-count-sort="879">
-<div class="thumbnail"><a href="./blog/open-source-in-2026/index.html" class="no-external">
+<div class="quarto-post image-right" data-index="2" data-categories="b3BlbiUyMHNvdXJjZSUyQ2NvbW11bml0aWVzJTJDYWklMkNwcm9ncmFtbWluZw==" data-listing-date-sort="1781481600000" data-listing-file-modified-sort="1795907587271" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="5" data-listing-word-count-sort="879">
+<div class="thumbnail"><a href="./blog/open-source-in-2026/index.html" class="no-external-icon">
 
 <p class="card-img-top"><img loading='lazy' src="blog/open-source-in-2026/share_cc_by_stgtspottings.png"  class="thumbnail-image card-img"/></p>
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./blog/open-source-in-2026/index.html" class="no-external">The state of subsurface open source in 2026</a>
+<a href="./blog/open-source-in-2026/index.html" class="no-external-icon">The state of subsurface open source in 2026</a>
 </h3>
 <div class="listing-categories">
 
@@ -276,12 +303,14 @@ Matt Hall
 <div class="listing-category" onclick="window.quartoListingCategory('cHJvZ3JhbW1pbmc='); return false;">programming</div>
 
 </div>
-<div class="delink listing-description"><a href="./blog/open-source-in-2026/index.html" class="no-external">
+<div class="listing-description">
+<a href="./blog/open-source-in-2026/index.html" class="no-external-icon">
 <p>Sharing the results from a community survey</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./blog/open-source-in-2026/index.html" class="no-external">
+<a href="./blog/open-source-in-2026/index.html" class="no-external-icon">
 <div class="listing-date">
 Jun 15, 2026
 </div>
@@ -291,15 +320,15 @@ Matt Hall
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="2" data-categories="b3BlbiUyMHNvdXJjZSUyQ2V2ZW50cw==" data-listing-date-sort="1781136000000" data-listing-file-modified-sort="1781860787284" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="5" data-listing-word-count-sort="928">
-<div class="thumbnail"><a href="./blog/lessons-from-a-workshop.html" class="no-external">
+<div class="quarto-post image-right" data-index="3" data-categories="b3BlbiUyMHNvdXJjZSUyQ2V2ZW50cw==" data-listing-date-sort="1781136000000" data-listing-file-modified-sort="1795907587263" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="5" data-listing-word-count-sort="928">
+<div class="thumbnail"><a href="./blog/lessons-from-a-workshop.html" class="no-external-icon" aria-hidden="true" tabindex="-1">
 
 <div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./blog/lessons-from-a-workshop.html" class="no-external">Lessons from a workshop</a>
+<a href="./blog/lessons-from-a-workshop.html" class="no-external-icon">Lessons from a workshop</a>
 </h3>
 <div class="listing-categories">
 
@@ -308,12 +337,14 @@ Matt Hall
 <div class="listing-category" onclick="window.quartoListingCategory('ZXZlbnRz'); return false;">events</div>
 
 </div>
-<div class="delink listing-description"><a href="./blog/lessons-from-a-workshop.html" class="no-external">
+<div class="listing-description">
+<a href="./blog/lessons-from-a-workshop.html" class="no-external-icon">
 <p>Reflections on the EAGE open source workshop</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./blog/lessons-from-a-workshop.html" class="no-external">
+<a href="./blog/lessons-from-a-workshop.html" class="no-external-icon">
 <div class="listing-date">
 Jun 11, 2026
 </div>
@@ -323,15 +354,15 @@ Matt Hall, Guillermo Vargas
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="3" data-categories="ZXZlbnRzJTJDb3BlbiUyMHNvdXJjZQ==" data-listing-date-sort="1780963200000" data-listing-file-modified-sort="1781860787290" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="9" data-listing-word-count-sort="1749">
-<div class="thumbnail"><a href="./blog/open-for-energy/index.html" class="no-external">
+<div class="quarto-post image-right" data-index="4" data-categories="ZXZlbnRzJTJDb3BlbiUyMHNvdXJjZQ==" data-listing-date-sort="1780963200000" data-listing-file-modified-sort="1795907587268" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="9" data-listing-word-count-sort="1749">
+<div class="thumbnail"><a href="./blog/open-for-energy/index.html" class="no-external-icon">
 
 <p class="card-img-top"><img loading='lazy' src="blog/open-for-energy/open-for-energy.jpg"  class="thumbnail-image card-img"/></p>
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./blog/open-for-energy/index.html" class="no-external">Open for Energy</a>
+<a href="./blog/open-for-energy/index.html" class="no-external-icon">Open for Energy</a>
 </h3>
 <div class="listing-categories">
 
@@ -340,12 +371,14 @@ Matt Hall, Guillermo Vargas
 <div class="listing-category" onclick="window.quartoListingCategory('b3BlbiUyMHNvdXJjZQ=='); return false;">open source</div>
 
 </div>
-<div class="delink listing-description"><a href="./blog/open-for-energy/index.html" class="no-external">
+<div class="listing-description">
+<a href="./blog/open-for-energy/index.html" class="no-external-icon">
 <p>Everything that happened at the 2026 EAGE open source workshop</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./blog/open-for-energy/index.html" class="no-external">
+<a href="./blog/open-for-energy/index.html" class="no-external-icon">
 <div class="listing-date">
 Jun 9, 2026
 </div>
@@ -355,27 +388,29 @@ Matt Hall, Guillermo Vargas
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="4" data-categories="cHJvZ3JhbW1pbmc=" data-listing-date-sort="1708905600000" data-listing-file-modified-sort="1781860787296" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="439">
-<div class="thumbnail"><a href="./blog/practice-form.html" class="no-external">
+<div class="quarto-post image-right" data-index="5" data-categories="cHJvZ3JhbW1pbmc=" data-listing-date-sort="1708905600000" data-listing-file-modified-sort="1795907587274" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="439">
+<div class="thumbnail"><a href="./blog/practice-form.html" class="no-external-icon" aria-hidden="true" tabindex="-1">
 
 <div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./blog/practice-form.html" class="no-external">Practice your form</a>
+<a href="./blog/practice-form.html" class="no-external-icon">Practice your form</a>
 </h3>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('cHJvZ3JhbW1pbmc='); return false;">programming</div>
 
 </div>
-<div class="delink listing-description"><a href="./blog/practice-form.html" class="no-external">
+<div class="listing-description">
+<a href="./blog/practice-form.html" class="no-external-icon">
 <p>Coding challenges for scientists and engineers</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./blog/practice-form.html" class="no-external">
+<a href="./blog/practice-form.html" class="no-external-icon">
 <div class="listing-date">
 Feb 26, 2024
 </div>
@@ -385,15 +420,15 @@ Matt Hall
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="5" data-categories="YWklMkNzYWZldHk=" data-listing-date-sort="1707177600000" data-listing-file-modified-sort="1781860787287" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="5" data-listing-word-count-sort="819">
-<div class="thumbnail"><a href="./blog/no-more-ai-cliches/index.html" class="no-external">
+<div class="quarto-post image-right" data-index="6" data-categories="YWklMkNzYWZldHk=" data-listing-date-sort="1707177600000" data-listing-file-modified-sort="1795907587265" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="5" data-listing-word-count-sort="819">
+<div class="thumbnail"><a href="./blog/no-more-ai-cliches/index.html" class="no-external-icon">
 
 <p class="card-img-top"><img loading='lazy' src="blog/no-more-ai-cliches/google-image-search-ai.png"  class="thumbnail-image card-img"/></p>
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./blog/no-more-ai-cliches/index.html" class="no-external">No more AI clichés</a>
+<a href="./blog/no-more-ai-cliches/index.html" class="no-external-icon">No more AI clichés</a>
 </h3>
 <div class="listing-categories">
 
@@ -402,12 +437,14 @@ Matt Hall
 <div class="listing-category" onclick="window.quartoListingCategory('c2FmZXR5'); return false;">safety</div>
 
 </div>
-<div class="delink listing-description"><a href="./blog/no-more-ai-cliches/index.html" class="no-external">
+<div class="listing-description">
+<a href="./blog/no-more-ai-cliches/index.html" class="no-external-icon">
 <p>Stop using these tired AI tropes</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./blog/no-more-ai-cliches/index.html" class="no-external">
+<a href="./blog/no-more-ai-cliches/index.html" class="no-external-icon">
 <div class="listing-date">
 Feb 6, 2024
 </div>
@@ -417,15 +454,15 @@ Matt Hall
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="6" data-categories="d2luZCUyQ2V2ZW50cw==" data-listing-date-sort="1705449600000" data-listing-file-modified-sort="1781860787283" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="782">
-<div class="thumbnail"><a href="./blog/deepwind-hackathon-projects/index.html" class="no-external">
+<div class="quarto-post image-right" data-index="7" data-categories="d2luZCUyQ2V2ZW50cw==" data-listing-date-sort="1705449600000" data-listing-file-modified-sort="1795907587260" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="782">
+<div class="thumbnail"><a href="./blog/deepwind-hackathon-projects/index.html" class="no-external-icon">
 
 <p class="card-img-top"><img loading='lazy' src="blog/deepwind-hackathon-projects/deepwind-hackathon.jpg"  class="thumbnail-image card-img"/></p>
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./blog/deepwind-hackathon-projects/index.html" class="no-external">DeepWind hackathon project round-up</a>
+<a href="./blog/deepwind-hackathon-projects/index.html" class="no-external-icon">DeepWind hackathon project round-up</a>
 </h3>
 <div class="listing-categories">
 
@@ -434,12 +471,14 @@ Matt Hall
 <div class="listing-category" onclick="window.quartoListingCategory('ZXZlbnRz'); return false;">events</div>
 
 </div>
-<div class="delink listing-description"><a href="./blog/deepwind-hackathon-projects/index.html" class="no-external">
+<div class="listing-description">
+<a href="./blog/deepwind-hackathon-projects/index.html" class="no-external-icon">
 <p>What went down at the DeepWind hackathon in Trondheim</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./blog/deepwind-hackathon-projects/index.html" class="no-external">
+<a href="./blog/deepwind-hackathon-projects/index.html" class="no-external-icon">
 <div class="listing-date">
 Jan 17, 2024
 </div>
@@ -449,15 +488,15 @@ Matt Hall
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="7" data-categories="ZXZlbnRzJTJDYWk=" data-listing-date-sort="1701648000000" data-listing-file-modified-sort="1781860787283" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="6" data-listing-word-count-sort="1121">
-<div class="thumbnail"><a href="./blog/force-hackathon-projects.html" class="no-external">
+<div class="quarto-post image-right" data-index="8" data-categories="ZXZlbnRzJTJDYWk=" data-listing-date-sort="1701648000000" data-listing-file-modified-sort="1795907587260" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="6" data-listing-word-count-sort="1121">
+<div class="thumbnail"><a href="./blog/force-hackathon-projects.html" class="no-external-icon" aria-hidden="true" tabindex="-1">
 
 <div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./blog/force-hackathon-projects.html" class="no-external">FORCE hackathon project round-up</a>
+<a href="./blog/force-hackathon-projects.html" class="no-external-icon">FORCE hackathon project round-up</a>
 </h3>
 <div class="listing-categories">
 
@@ -466,12 +505,14 @@ Matt Hall
 <div class="listing-category" onclick="window.quartoListingCategory('YWk='); return false;">ai</div>
 
 </div>
-<div class="delink listing-description"><a href="./blog/force-hackathon-projects.html" class="no-external">
+<div class="listing-description">
+<a href="./blog/force-hackathon-projects.html" class="no-external-icon">
 <p>All the projects at the FORCE LLM hackathon in Stavanger</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./blog/force-hackathon-projects.html" class="no-external">
+<a href="./blog/force-hackathon-projects.html" class="no-external-icon">
 <div class="listing-date">
 Dec 4, 2023
 </div>
@@ -481,22 +522,24 @@ Matt Hall
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="8" data-listing-date-sort="1701475200000" data-listing-file-modified-sort="1781860787297" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="426">
-<div class="thumbnail"><a href="./blog/the-chatbots-are-coming/index.html" class="no-external">
+<div class="quarto-post image-right" data-index="9" data-listing-date-sort="1701475200000" data-listing-file-modified-sort="1795907587276" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="426">
+<div class="thumbnail"><a href="./blog/the-chatbots-are-coming/index.html" class="no-external-icon" aria-hidden="true" tabindex="-1">
 
 <div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./blog/the-chatbots-are-coming/index.html" class="no-external">The chatbots are coming</a>
+<a href="./blog/the-chatbots-are-coming/index.html" class="no-external-icon">The chatbots are coming</a>
 </h3>
-<div class="delink listing-description"><a href="./blog/the-chatbots-are-coming/index.html" class="no-external">
+<div class="listing-description">
+<a href="./blog/the-chatbots-are-coming/index.html" class="no-external-icon">
 <p>What happened at the FORCE LLM hackathon in Stavanger</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./blog/the-chatbots-are-coming/index.html" class="no-external">
+<a href="./blog/the-chatbots-are-coming/index.html" class="no-external-icon">
 <div class="listing-date">
 Dec 2, 2023
 </div>
@@ -506,15 +549,15 @@ Matt Hall
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="9" data-categories="ZXZlbnRzJTJDd2luZA==" data-listing-date-sort="1701043200000" data-listing-file-modified-sort="1781860787280" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="223">
-<div class="thumbnail"><a href="./blog/a-wind-powered-hackathon.html" class="no-external">
+<div class="quarto-post image-right" data-index="10" data-categories="ZXZlbnRzJTJDd2luZA==" data-listing-date-sort="1701043200000" data-listing-file-modified-sort="1795907587258" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="223">
+<div class="thumbnail"><a href="./blog/a-wind-powered-hackathon.html" class="no-external-icon" aria-hidden="true" tabindex="-1">
 
 <div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./blog/a-wind-powered-hackathon.html" class="no-external">A wind-powered hackathon</a>
+<a href="./blog/a-wind-powered-hackathon.html" class="no-external-icon">A wind-powered hackathon</a>
 </h3>
 <div class="listing-categories">
 
@@ -523,12 +566,14 @@ Matt Hall
 <div class="listing-category" onclick="window.quartoListingCategory('d2luZA=='); return false;">wind</div>
 
 </div>
-<div class="delink listing-description"><a href="./blog/a-wind-powered-hackathon.html" class="no-external">
+<div class="listing-description">
+<a href="./blog/a-wind-powered-hackathon.html" class="no-external-icon">
 <p>A new event devoted to offshore wind energy</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./blog/a-wind-powered-hackathon.html" class="no-external">
+<a href="./blog/a-wind-powered-hackathon.html" class="no-external-icon">
 <div class="listing-date">
 Nov 27, 2023
 </div>
@@ -538,27 +583,29 @@ Matt Hall
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="10" data-categories="Y29tbXVuaWNhdGlvbg==" data-listing-date-sort="1699228800000" data-listing-file-modified-sort="1781860787284" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="321">
-<div class="thumbnail"><a href="./blog/im-not-stupid-im-just.html" class="no-external">
+<div class="quarto-post image-right" data-index="11" data-categories="Y29tbXVuaWNhdGlvbg==" data-listing-date-sort="1699228800000" data-listing-file-modified-sort="1795907587263" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="321">
+<div class="thumbnail"><a href="./blog/im-not-stupid-im-just.html" class="no-external-icon" aria-hidden="true" tabindex="-1">
 
 <div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./blog/im-not-stupid-im-just.html" class="no-external">I’m not stupid I’m just…</a>
+<a href="./blog/im-not-stupid-im-just.html" class="no-external-icon">I’m not stupid I’m just…</a>
 </h3>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('Y29tbXVuaWNhdGlvbg=='); return false;">communication</div>
 
 </div>
-<div class="delink listing-description"><a href="./blog/im-not-stupid-im-just.html" class="no-external">
+<div class="listing-description">
+<a href="./blog/im-not-stupid-im-just.html" class="no-external-icon">
 <p>…curious, …in a hurry, …not that interested</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./blog/im-not-stupid-im-just.html" class="no-external">
+<a href="./blog/im-not-stupid-im-just.html" class="no-external-icon">
 <div class="listing-date">
 Nov 6, 2023
 </div>
@@ -568,27 +615,29 @@ Matt Hall
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="11" data-categories="Y29tbXVuaXRpZXM=" data-listing-date-sort="1698710400000" data-listing-file-modified-sort="1781860787296" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="257">
-<div class="thumbnail"><a href="./blog/software-underground-is-moving.html" class="no-external">
+<div class="quarto-post image-right" data-index="12" data-categories="Y29tbXVuaXRpZXM=" data-listing-date-sort="1698710400000" data-listing-file-modified-sort="1795907587274" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="257">
+<div class="thumbnail"><a href="./blog/software-underground-is-moving.html" class="no-external-icon" aria-hidden="true" tabindex="-1">
 
 <div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./blog/software-underground-is-moving.html" class="no-external">Software Underground is moving</a>
+<a href="./blog/software-underground-is-moving.html" class="no-external-icon">Software Underground is moving</a>
 </h3>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('Y29tbXVuaXRpZXM='); return false;">communities</div>
 
 </div>
-<div class="delink listing-description"><a href="./blog/software-underground-is-moving.html" class="no-external">
+<div class="listing-description">
+<a href="./blog/software-underground-is-moving.html" class="no-external-icon">
 <p>The social network for digital geoscientists is moving house</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./blog/software-underground-is-moving.html" class="no-external">
+<a href="./blog/software-underground-is-moving.html" class="no-external-icon">
 <div class="listing-date">
 Oct 31, 2023
 </div>
@@ -598,27 +647,29 @@ Matt Hall
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="12" data-categories="ZXZlbnRz" data-listing-date-sort="1698278400000" data-listing-file-modified-sort="1781860787284" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="351">
-<div class="thumbnail"><a href="./blog/hackathon-season.html" class="no-external">
+<div class="quarto-post image-right" data-index="13" data-categories="ZXZlbnRz" data-listing-date-sort="1698278400000" data-listing-file-modified-sort="1795907587263" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="351">
+<div class="thumbnail"><a href="./blog/hackathon-season.html" class="no-external-icon" aria-hidden="true" tabindex="-1">
 
 <div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./blog/hackathon-season.html" class="no-external">Hackathon season</a>
+<a href="./blog/hackathon-season.html" class="no-external-icon">Hackathon season</a>
 </h3>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('ZXZlbnRz'); return false;">events</div>
 
 </div>
-<div class="delink listing-description"><a href="./blog/hackathon-season.html" class="no-external">
+<div class="listing-description">
+<a href="./blog/hackathon-season.html" class="no-external-icon">
 <p>Social coding is still the best coding</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./blog/hackathon-season.html" class="no-external">
+<a href="./blog/hackathon-season.html" class="no-external-icon">
 <div class="listing-date">
 Oct 26, 2023
 </div>
@@ -628,27 +679,29 @@ Matt Hall
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="13" data-categories="Y29tbXVuaWNhdGlvbg==" data-listing-date-sort="1697414400000" data-listing-file-modified-sort="1781860787297" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="273">
-<div class="thumbnail"><a href="./blog/welcome-to-scienxlab.html" class="no-external">
+<div class="quarto-post image-right" data-index="14" data-categories="Y29tbXVuaWNhdGlvbg==" data-listing-date-sort="1697414400000" data-listing-file-modified-sort="1795907587276" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="273">
+<div class="thumbnail"><a href="./blog/welcome-to-scienxlab.html" class="no-external-icon" aria-hidden="true" tabindex="-1">
 
 <div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./blog/welcome-to-scienxlab.html" class="no-external">Welcome to scienxlab</a>
+<a href="./blog/welcome-to-scienxlab.html" class="no-external-icon">Welcome to scienxlab</a>
 </h3>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('Y29tbXVuaWNhdGlvbg=='); return false;">communication</div>
 
 </div>
-<div class="delink listing-description"><a href="./blog/welcome-to-scienxlab.html" class="no-external">
+<div class="listing-description">
+<a href="./blog/welcome-to-scienxlab.html" class="no-external-icon">
 <p>The blog is back!</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./blog/welcome-to-scienxlab.html" class="no-external">
+<a href="./blog/welcome-to-scienxlab.html" class="no-external-icon">
 <div class="listing-date">
 Oct 16, 2023
 </div>
@@ -739,7 +792,8 @@ Matt Hall
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
       // Inspect non-navigation links and adorn them if external
-     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
       for (var i=0; i<links.length; i++) {
         const link = links[i];
         if (!isInternal(link.href)) {
@@ -748,8 +802,69 @@ Matt Hall
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+          if (!link.classList.contains('no-external-icon')) {
+          }
         }
       }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
       const config = {
         allowHTML: true,
@@ -763,6 +878,7 @@ Matt Hall
         interactiveBorder: 10,
         theme: 'quarto',
         placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
       };
       if (contentFn) {
         config.content = contentFn;
@@ -925,44 +1041,54 @@ Matt Hall
           const lineIds = lines.map((line) => {
             return targetCell + "-" + line;
           })
-          let top = null;
-          let height = null;
-          let parent = null;
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
           if (lineIds.length > 0) {
-              //compute the position of the single el (top and bottom and make a div)
-              const el = window.document.getElementById(lineIds[0]);
-              top = el.offsetTop;
-              height = el.offsetHeight;
-              parent = el.parentElement.parentElement;
-            if (lineIds.length > 1) {
-              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
-              height = bottom - top;
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
             }
-            if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it 
-              let div = window.document.getElementById("code-annotation-line-highlight");
-              if (div === null) {
-                div = window.document.createElement("div");
-                div.setAttribute("id", "code-annotation-line-highlight");
-                div.style.position = 'absolute';
-                parent.appendChild(div);
-              }
-              div.style.top = top - 2 + "px";
-              div.style.height = height + 4 + "px";
-              div.style.left = 0;
-              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-              if (gutterDiv === null) {
-                gutterDiv = window.document.createElement("div");
-                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-                gutterDiv.style.position = 'absolute';
-                const codeCell = window.document.getElementById(targetCell);
-                const gutter = codeCell.querySelector('.code-annotation-gutter');
-                gutter.appendChild(gutterDiv);
-              }
-              gutterDiv.style.top = top - 2 + "px";
-              gutterDiv.style.height = height + 4 + "px";
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
             }
+            placeBand(gutterDiv, el, lastEl);
             selectedAnnoteEl = annoteEl;
           }
         };
@@ -1060,6 +1186,9 @@ Matt Hall
       }
     }
   });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
   </script>
 </div> <!-- /content -->
 <footer class="footer">
