@@ -1,8 +1,8 @@
 ---
-title: "FORCE Hackathon — vibecode edition"
+title: "FORCE Hackathon 2026"
 author: "Matt Hall"
 date: "2026-11-28"
-description: "Vibecoding comes to the FORCE hackathon in Stavanger"
+description: "Vibecoding comes to the 4th edition of this event, here are the 17+ projects"
 ---
 
 ![Two teams, the Jackups and the Jacks of All Trades, collaborated around an agentic harness called Jack.](./hackers.jpg)
