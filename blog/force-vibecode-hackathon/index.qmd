@@ -37,15 +37,15 @@ On the practical side, I thought we would probably have smaller teams — and w
 
 Here's a very quick rundown of the teams and projects:
 
-— **The Jackups** — All about Jack, and the first project — Simon Stavland, Bruna Atamanczuk, Julius Parulek
+— **The Jackups** — All about Jack, and the first project — Simon Stavland, Bruna Atamanczuk, Julius Parulek — [Jack product](https://getjack.dev/)
 - **Jack of all Trades** — More projects using Jack — Rhuan Samary Barreto, Olav Angell, Omar Kotb
 - **CHAP** — Agentic porosity transform workflow — Umed Kakhkhorov, Alex Dunbar
-- **Latent Exploration** — Exploring the seismic embedding space — David Wade, Trond Kirkevik, Jan Ove Knutsen
+- **Latent Exploration** — Exploring the seismic embedding space — David Wade, Trond Kirkevik, Jan Ove Knutsen – [GitHub](https://github.com/TKirkevik/seismic-foundation-model-for-prestack-data)
 - **Resist** — Resistivity algorithms and inversion tools for Ekofisk — Dylan Loss, David Larsen, Ove Kuvåssæter
 - **Dirso** — Exploring Sodir's open data — Andres Hatløy, Harald Sund, Øystein Leiknes Nag, Kjersti Evensen
 - **WellGraph** — Knowledge graph of 5,326 Norwegian end-of-well reports — Jie Cao, Faiz Hirzi Ridhadin, Ketil Nummedal
 - **AVO Busters** — Semi-automatic AVO for lithology prediction — Jørgen Jacobsen Vaet, Nam Pham, Alexandre Penha
-- **Rock Echo** — Educational analogue finder and some games — Frode Aarstad, Zana Pepaj Kajolli, Akram ourir
+- **Rock Echo** — Educational analogue finder and some games — Frode Aarstad, Zana Pepaj Kajolli, Akram Ourir
 - **MEGA2** — Running reservoir simulations — Alexander Kovalevich, Abdul Saboor Khan
 - **Reservoir Dogs** — Evidence-based well analysis using reports and search — Varun Sharman, Ashay Singh
 - **Truebore** — Search records from 1,970 Norwegian exploration wells — Nikita Alexeev
