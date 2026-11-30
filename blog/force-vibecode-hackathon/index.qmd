@@ -41,7 +41,7 @@ Here's a very quick rundown of the teams and projects:
 - **Jack of all Trades** — More projects using Jack — Rhuan Samary Barreto, Olav Angell, Omar Kotb
 - **CHAP** — Agentic porosity transform workflow — Umed Kakhkhorov, Alex Dunbar
 - **Latent Exploration** — Exploring the seismic embedding space — David Wade, Trond Kirkevik, Jan Ove Knutsen – [GitHub](https://github.com/TKirkevik/seismic-foundation-model-for-prestack-data)
-- **Resist** — Resistivity algorithms and inversion tools for Ekofisk — Dylan Loss, David Larsen, Ove Kuvåssæter
+- **Resist** — Resistivity algorithms and inversion tools for Ekofisk — Dylan Loss, David Larsen, Ove Kuvåssæter — [GitHub](https://github.com/dylanploss/resist)
 - **Dirso** — Exploring Sodir's open data — Andres Hatløy, Harald Sund, Øystein Leiknes Nag, Kjersti Evensen
 - **WellGraph** — Knowledge graph of 5,326 Norwegian end-of-well reports — Jie Cao, Faiz Hirzi Ridhadin, Ketil Nummedal
 - **AVO Busters** — Semi-automatic AVO for lithology prediction — Jørgen Jacobsen Vaet, Nam Pham, Alexandre Penha
