@@ -37,7 +37,7 @@ On the practical side, I thought we would probably have smaller teams — and w
 
 Here's a very quick rundown of the teams and projects:
 
-— **The Jackups** — All about Jack, and the first project — Simon Stavland, Bruna Atamanczuk, Julius Parulek — [Jack product](https://getjack.dev/)
+- **The Jackups** — All about Jack, and the first project — Simon Stavland, Bruna Atamanczuk, Julius Parulek — [Jack product](https://getjack.dev/)
 - **Jack of all Trades** — More projects using Jack — Rhuan Samary Barreto, Olav Angell, Omar Kotb
 - **CHAP** — Agentic porosity transform workflow — Umed Kakhkhorov, Alex Dunbar
 - **Latent Exploration** — Exploring the seismic embedding space — David Wade, Trond Kirkevik, Jan Ove Knutsen – [GitHub](https://github.com/TKirkevik/seismic-foundation-model-for-prestack-data)
