@@ -52,7 +52,7 @@ Here's a very quick rundown of the teams and projects:
 - **Well Modelled Benchmark** — Predict missing curves; benchmark gap-filling models — Erling Hugo Jensen, Dmitry Rudshin, Vetle Nevland, Karl Simpson
 - **Bias Busters Decision Modelers** — Reference class forecasting for field development decisions — Eric Nesvold, Mathias Chakib Bellout
 - **WellcatGame** — Drill-or-drop well decision game from real Norwegian Shelf history — Hoang Nguyen, Frank Haugen
-- **Team Underpressure** — Pore-pressure and fracture-gradient analysis with uncertainty — Stefan Catalin Craciun, Ashley Russell, Aashish Karki, Victor Escobar
+- **Team Underpressure** — Pore-pressure and fracture-gradient analysis with uncertainty — Stefan Catalin Craciun, Ashley Russell, Aashish Karki, Victor Escobar — [GitHub](https://github.com/equinor/force-hackathon-2026-pore-pressure-fracture-gradient-analysis)
 - **Team Volcano** — Hunting oil seeps with SAR — Andrew Moyle, Kamila Kulmambetova, Håkon Nese, Erik Berthelsen
 
 Rather than go into a lot of detail, I will instead leave you with the video from the demo session. If you watch it, you will notice that we did not optimize for this recording 😀 But hopefully you can get the jist of what the projects were about and what they achieved.
